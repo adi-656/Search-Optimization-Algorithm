@@ -1,11 +1,5 @@
 /*
  * Author: Aditya Sinha
- * office hours 
- * https://claude.ai/share/fa5a6844-c999-476b-8679-9437b94ea38d
- * https://www.tutorialspoint.com/cprogramming/c_pointers_vs_multi_dimensional_arrays.htm
- * https://stackoverflow.com/questions/2093711/passing-an-array-containing-pointers-to-a-function-properly
- * https://stackoverflow.com/questions/9727014/handling-unrolled-loop-remainder
- * piazza
  */
 
 
